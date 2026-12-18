@@ -1,0 +1,4 @@
+docker compose run --rm lab python check.py
+ Container 04-ndt-localization-lab-run-c57f298e9af2 Creating 
+ Container 04-ndt-localization-lab-run-c57f298e9af2 Created 
+Обе функции проверены: координаты, градусы, направление поворота и вызов matcher.align.

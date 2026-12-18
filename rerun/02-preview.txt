@@ -1,0 +1,5 @@
+docker compose run --rm lab python run.py --mode preview --output output/repeat-2026-12-18/preview
+ Container 04-ndt-localization-lab-run-1ec3f5b7a7f0 Creating 
+ Container 04-ndt-localization-lab-run-1ec3f5b7a7f0 Created 
+Прочитано 301 облаков из MCAP
+Откройте output/repeat-2026-12-18/preview/report.html

@@ -1,0 +1,22 @@
+docker compose run --rm lab python run.py --mode trajectory --case near --output output/repeat-2026-12-18/trajectory
+ Container 04-ndt-localization-lab-run-c67aeae87dc6 Creating 
+ Container 04-ndt-localization-lab-run-c67aeae87dc6 Created 
+Прочитано 301 облаков из MCAP
+Загрузка PCD и построение NDT, ячейка 1 м...
+[VoxelGridCovariance::applyFilter] Invalid eigen value! (-2.55689e-12, 0.0521518, 0.158593)
+[VoxelGridCovariance::applyFilter] Invalid eigen value! (-3.45864e-12, 0.0072246, 0.0349021)
+[VoxelGridCovariance::applyFilter] Invalid eigen value! (-3.48072e-12, 0.00141705, 0.116004)
+  кадр 0: расхождение 0.026 м, итераций 10
+  кадр 25: расхождение 0.050 м, итераций 1
+  кадр 50: расхождение 0.025 м, итераций 1
+  кадр 75: расхождение 0.024 м, итераций 1
+  кадр 100: расхождение 0.040 м, итераций 1
+  кадр 125: расхождение 0.063 м, итераций 1
+  кадр 150: расхождение 0.051 м, итераций 1
+  кадр 175: расхождение 0.063 м, итераций 1
+  кадр 200: расхождение 0.053 м, итераций 1
+  кадр 225: расхождение 0.053 м, итераций 1
+  кадр 250: расхождение 0.014 м, итераций 1
+  кадр 275: расхождение 0.022 м, итераций 1
+  кадр 300: расхождение 0.042 м, итераций 1
+Откройте output/repeat-2026-12-18/trajectory/report.html

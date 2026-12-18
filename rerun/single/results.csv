@@ -1,0 +1,2 @@
+﻿initial_difference_m,initial_angle_deg,final_difference_m,final_angle_deg,converged,iterations,likelihood,ndt_seconds,call_seconds,frame,resolution_m,case
+0.9999999999793658,5.000041518344469,0.026322479402013994,0.13790724690116993,True,10,2.33933166230631,0.321560937,0.32463362799990136,0,1.0,near
